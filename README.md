@@ -1,6 +1,6 @@
 # ai-agent-a11y-accessibility-reviewer
 
-Use this agent to review code for accessibility (a11y) compliance. Use after writing UI components, forms, navigation, or interactive elements. Evaluates WCAG 2.1/2.2, WAI-ARIA, VoiceOver, and TalkBack compliance for React and React Native.
+Review React and React Native UI code for accessibility (WCAG 2.1/2.2, WAI-ARIA, VoiceOver, TalkBack), fix Critical and Major issues local to the reviewed code, and report the rest. Use after writing or changing UI components, forms, navigation, or interactive elements.
 
 ## Install
 
