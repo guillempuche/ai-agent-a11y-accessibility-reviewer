@@ -5,11 +5,7 @@ Review React and React Native UI code for accessibility (WCAG 2.1/2.2, WAI-ARIA,
 ## Install
 
 ```bash
-# Add marketplace (uses repo slug)
-/plugin marketplace add guillempuche/ai-agent-a11y-accessibility-reviewer
-
-# Install plugin (plugin name is topic-only)
-/plugin install a11y-accessibility-reviewer@guillempuche-ai-agent-a11y-accessibility-reviewer
+/plugin install a11y-accessibility-reviewer --marketplace guillempuche/ai-agent-a11y-accessibility-reviewer
 ```
 
 In Codex, copy [`codex/agents/a11y-accessibility-reviewer.toml`](codex/agents/a11y-accessibility-reviewer.toml) into `.codex/agents/` (project) or `~/.codex/agents/` (personal); Codex plugins cannot install agents.
